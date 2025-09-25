@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "India",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.9
+  },
+  {
+    "id": 2,
+    "name": "Steve Smith",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "Australia",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "country": "Australia",
+    "handedness": "Right-handed",
+    "name": "Kane Williamson",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+   "price": 1500000,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Joe Root",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "England",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "name": "Babar Azam",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "Pakistan",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "name": "Ben Stokes",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "England",
+    "handedness": "Left-handed",
+    "price": 1500000,
+    "rating": 4.6
+  },
+  {
+    "id": 7,
+    "name": "Rohit Sharma",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "India",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.6
+  },
+  {
+    "id": 8,
+    "name": "Pat Cummins",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "Australia",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "name": "Trent Boult",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "New Zealand",
+    "handedness": "Right-handed",
+    "price": 1500000,
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "name": "David Warner",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "Australia",
+    "handedness": "Left-handed",
+    "price": 1500000,
+    "rating": 4.5
+  },
+  {
+    "id": 11,
+    "name": "Shaheen Afridi",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "Pakistan",
+    "handedness": "Left-handed",
+    "price": 1500000,
+    "rating": 4.4
+  },
+  {
+    "id": 12,
+    "name": "Quinton de Kock",
+    "imageUrl": "https://i.ibb.co.com/7MKdr1p/3-A0-J3-C5-scaled.webp",
+    "country": "South Africa",
+    "handedness": "Left-handed",
+    "price": 1500000,
+    "rating": 4.5
+  }
+]
